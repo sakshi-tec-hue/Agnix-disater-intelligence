@@ -1,0 +1,8 @@
+{
+  "name": "AgniX — Autonomous Disaster Intelligence \u0026 Response System",
+  "description": "Software-based disaster management and autonomous rescue robot simulation command centre featuring A* pathfinding, virtual sensors, explainable AI decisions, victim \u0026 hazard monitoring, and mission analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
